@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Asi Jelita Tamba</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+        --color-maroon: #7a1f2b;
+        --color-gold: #c9961a;
+        --color-gold-dark: #8a6508;
+    }
+</style>
+</head>
+
+<body class="bg-amber-50 text-gray-800">
+    <header class="sticky top-0 z-50 bg-maroon text-white shadow-md">
+        <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between px-6 py-4">
+
+            <a href="index.html"
+                class="rounded text-xl font-bold transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                Asi Jelita Tamba</a>
+
+            <button id="menu-button"
+                class="rounded px-2 text-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white md:hidden"
+                aria-label="Buka menu">☰</button>
+
+            <ul id="menu" class="hidden w-full flex-col gap-2 pt-4 md:flex md:w-auto md:flex-row md:gap-6 md:pt-0">
+                <li><a href="index.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Home</a>
+                </li>
+                <li><a href="about.html"
+                        class="block rounded py-1 font-medium text-gold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">About</a>
+                </li>
+                <li><a href="portfolio.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Portfolio</a>
+                </li>
+                <li><a href="grade.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Grade</a>
+                </li>
+                <li><a href="registration.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Registration</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <section class="mx-auto flex max-w-6xl flex-col items-center gap-8 px-6 py-12 md:flex-row md:items-start">
+            <img src="assets/images/foto-saya.jpeg" alt="Foto Asi Jelita Tamba"
+                class="aspect-[3/4] w-56 rounded-2xl border-4 border-gold object-cover shadow-lg">
+
+            <div class="text-center md:text-left">
+                <h1 class="text-3xl font-bold text-maroon md:text-4xl">Asi Jelita Tamba</h1>
+                <p class="mt-2 font-semibold uppercase tracking-wide text-gold-dark">Mahasiswa Sistem Informasi</p>
+                <ul class="mt-4 space-y-1 text-gray-700">
+                    <li><strong>Program Studi:</strong> Sistem Informasi</li>
+                    <li><strong>Universitas:</strong> Universitas Advent Indonesia (UNAI)</li>
+                </ul>
+                <p class="mt-4 text-lg text-gray-700">
+                    Saat ini saya mendalami pengembangan web dan sistem informasi sambil
+                    bekerja di Kantor Dekan FTI. Situs ini adalah ruang saya untuk menunjukkan apa yang sudah saya
+                    pelajari.
+                </p>
+            </div>
+        </section>
+
+        <section class="mx-auto max-w-6xl px-6 py-8">
+            <h2 class="mb-6 text-2xl font-bold text-maroon">Biografi Saya</h2>
+            <div class="space-y-4 rounded-xl bg-white p-6 text-gray-700 shadow">
+                <p>
+                    Halo, nama saya Asi Jelita Tamba. Saya kuliah di Universitas Advent Indonesia
+                    dan memilih jurusan Sistem Informasi karena ingin berkembang di dunia IT dan menambah wawasan.
+                </p>
+                <p>
+                    Saya mudah penasaran dengan cara teknologi mengubah kehidupan sehari-hari,
+                    dan rasa ingin tahu itu yang mendorong saya mencoba hal baru, mulai dari
+                    membuat halaman web sampai belajar resep baru dari YouTube.
+                    Selama di UNAI, saya juga belajar membagi waktu antara kuliah dan pekerjaan.
+                </p>
+                <p>
+                    Di waktu luang, saya suka memasak dan mencoba banyak resep dari YouTube untuk saya pelajari.
+                    Saya juga suka menonton saat merasa bosan dan berjalan sore sebentar untuk menghilangkan stres.
+                </p>
+            </div>
+        </section>
+
+        <section class="mx-auto max-w-6xl px-6 py-8">
+            <h2 class="mb-6 text-2xl font-bold text-maroon">Pendidikan</h2>
+            <div class="space-y-4">
+
+                <div class="rounded-xl border-l-4 border-gold bg-white p-6 shadow">
+                    <h3 class="text-lg font-semibold text-maroon">Universitas Advent Indonesia, Bandung</h3>
+                    <p class="mt-1 text-gray-600">S1 Sistem Informasi, 2025 - sekarang</p>
+                </div>
+
+                <div class="rounded-xl border-l-4 border-gold bg-white p-6 shadow">
+                    <h3 class="text-lg font-semibold text-maroon">SMP-SMA Swasta Bina Guna, Tanah Jawa</h3>
+                    <p class="mt-1 text-gray-600">2017 - 2023</p>
+                </div>
+
+                <div class="rounded-xl border-l-4 border-gold bg-white p-6 shadow">
+                    <h3 class="text-lg font-semibold text-maroon">SD Swasta Barak Kaca, Riau</h3>
+                    <p class="mt-1 text-gray-600">2011 - 2017</p>
+                </div>
+
+            </div>
+        </section>
+        <section class="mx-auto max-w-6xl px-6 py-8">
+            <h2 class="mb-6 text-2xl font-bold text-maroon">Skill</h2>
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+
+                <div class="rounded-xl bg-white p-6 shadow">
+                    <h3 class="text-lg font-semibold text-maroon">Skill Teknis</h3>
+                    <ul class="mt-3 list-disc space-y-1 pl-5 text-gray-700">
+                        <li>HTML dan CSS.</li>
+                        <li>Tailwind CSS (sedang belajar).</li>
+                    </ul>
+                </div>
+
+                <div class="rounded-xl bg-white p-6 shadow">
+                    <h3 class="text-lg font-semibold text-maroon">Skill Non-Teknis</h3>
+                    <ul class="mt-3 list-disc space-y-1 pl-5 text-gray-700">
+                        <li>Manajemen waktu antara kuliah dan pekerjaan.</li>
+                        <li>Kerja sama tim.</li>
+                        <li>Disiplin.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="mx-auto max-w-6xl px-6 py-8">
+            <h2 class="mb-6 text-2xl font-bold text-maroon">Pengalaman</h2>
+            <div class="space-y-4">
+
+                <div class="rounded-xl border-l-4 border-gold bg-white p-6 shadow">
+                    <h3 class="text-lg font-semibold text-maroon">Sekretaris Dekan, Kantor FTI UNAI</h3>
+                    <p class="mt-1 text-sm text-gray-500">Semester Ganjil 2026 - sekarang</p>
+                    <p class="mt-1 text-gray-600">
+                        Saya Menganalisis data mahasiswa FTI menggunakan Modul untuk membantu dekan
+                        fakultas memantau perkembangan akademik. Mengelola tugas lain, seperti
+                        surat dan arsip di kantor dekan.
+                    </p>
+                </div>
+                <div class="rounded-xl border-l-4 border-gold bg-white p-6 shadow">
+                    <h3 class="text-lg font-semibold text-maroon">Asisten Dosen, Kantor FTI UNAI</h3>
+                    <p class="mt-1 text-sm text-gray-500">Semester Genap 2025</p>
+                    <p class="mt-1 text-gray-600">
+                        Saya Memeriksa dan menilai tugas mahasiswa pada mata kuliah seperti basis it skill,
+                        serta merekap nilai dan membantu dosen mengawasi saat ujian.
+                    </p>
+                </div>
+                <div class="rounded-xl border-l-4 border-gold bg-white p-6 shadow">
+                    <h3 class="text-lg font-semibold text-maroon">Bendahara, Outside Club</h3>
+                    <p class="mt-1 text-sm text-gray-500">2026 - sekarang</p>
+                    <p class="mt-1 text-gray-600">
+                        Saya Mencatat pemasukan dan pengeluaran organisasi serta menyusun laporan keuangan
+                        setiap bulan atau setiap kegiatan untuk dipertanggungjawabkan kepada anggota.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mx-auto max-w-6xl px-6 py-8">
+            <h2 class="mb-6 text-2xl font-bold text-maroon">Minat dan Tujuan</h2>
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+
+                <div class="rounded-xl bg-white p-6 shadow">
+                    <h3 class="text-lg font-semibold text-maroon">Hobi dan Minat</h3>
+                    <ul class="mt-3 list-disc space-y-2 pl-5 text-gray-700">
+                        <li><strong>Menonton</strong> - merasa lebih tenang dan tidak stres.</li>
+                        <li><strong>Memasak</strong> - mencoba resep sederhana dan membaginya ke orang lain.</li>
+                        <li><strong>Jalan sore</strong> - menjaga kesehatan dan menenangkan pikiran.</li>
+                    </ul>
+                </div>
+
+                <div class="rounded-xl bg-white p-6 shadow">
+                    <h3 class="text-lg font-semibold text-maroon">Tujuan Profesional</h3>
+                    <ol class="mt-3 list-decimal space-y-2 pl-5 text-gray-700">
+                        <li>Menyelesaikan kuliah Sistem Informasi dengan IPK yang baik. [sebutkan target jika ada]</li>
+                        <li>Menguasai JavaScript dan membangun lebih banyak proyek web untuk portofolio.</li>
+                        <li>Menerapkan kemampuan analisis data dan sistem informasi untuk membantu organisasi bekerja
+                            lebih efisien.</li>
+                    </ol>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="mx-auto max-w-6xl px-6 pb-16 pt-8 text-center">
+            <h2 class="mb-6 text-2xl font-bold text-maroon">Tautan dan CV</h2>
+
+            <div class="flex flex-wrap justify-center gap-4">
+
+                <a href="https://github.com/asijelita-2582002" target="_blank" rel="noopener"
+                    class="inline-block rounded-lg bg-maroon px-6 py-3 font-semibold text-white transition hover:bg-gold-dark focus:outline-none focus:ring-2 focus:ring-gold-dark focus:ring-offset-2">
+                    GitHub
+                </a>
+
+                <a href="assets/docs/CV Asi Jelita Tamba.pdf" download
+                    class="inline-block rounded-lg border-2 border-maroon px-6 py-3 font-semibold text-maroon transition hover:bg-maroon hover:text-white focus:outline-none focus:ring-2 focus:ring-gold-dark focus:ring-offset-2">
+                    Unduh CV (PDF)
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-maroon py-6 text-center text-white">
+        <p>&copy; 2026 Asi Jelita Tamba</p>
+        <p class="mt-1 text-sm">Mahasiswa Sistem Informasi, Universitas Advent Indonesia</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade | Asi Jelita Tamba</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --color-maroon: #7a1f2b;
+            --color-gold: #c9961a;
+            --color-gold-dark: #8a6508;
+        }
+    </style>
+</head>
+
+<body class="bg-amber-50 text-gray-800">
+    <header class="sticky top-0 z-50 bg-maroon text-white shadow-md">
+        <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between px-6 py-4">
+
+            <a href="index.html"
+                class="rounded text-xl font-bold transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                Asi Jelita Tamba</a>
+
+            <button id="menu-button"
+                class="rounded px-2 text-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white md:hidden"
+                aria-label="Buka menu">☰</button>
+
+            <ul id="menu" class="hidden w-full flex-col gap-2 pt-4 md:flex md:w-auto md:flex-row md:gap-6 md:pt-0">
+                <li><a href="index.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Home</a>
+                </li>
+                <li><a href="about.html"
+                        class="block rounded py-1 font-medium hover:text-gold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">About</a>
+                </li>
+                <li><a href="portfolio.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Portfolio</a>
+                </li>
+                <li><a href="grade.html"
+                        class="block rounded py-1 font-medium transition text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Grade</a>
+                </li>
+                <li><a href="registration.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Registration</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="mx-auto max-w-2xl px-6 py-10">
+        <div class="rounded-xl bg-white p-6 shadow-md md:p-8">
+
+            <h1 class="text-3xl font-bold text-maroon">Student Grade Management System</h1>
+            <p class="mt-1 text-gray-700">Odd semester - Academic year 2026/2027</p>
+
+            <form id="gradeForm" novalidate class="mt-6 space-y-4">
+
+                <div>
+                    <label for="studentName" class="mb-1 block font-bold">Student Name</label>
+                    <input type="text" id="studentName" placeholder="Enter student name"
+                        class="w-full rounded-lg border border-gray-300 p-3 focus:border-maroon focus:outline-none focus:ring-2 focus:ring-maroon">
+                </div>
+
+                <div>
+                    <label for="nim" class="mb-1 block font-bold">NIM</label>
+                    <input type="text" id="nim" inputmode="numeric" placeholder="Enter student NIM"
+                        class="w-full rounded-lg border border-gray-300 p-3 focus:border-maroon focus:outline-none focus:ring-2 focus:ring-maroon">
+                </div>
+
+                <div>
+                    <label for="task1" class="mb-1 block font-bold">Assignment - 1</label>
+                    <input type="number" id="task1" min="0" max="100" step="any" placeholder="0 - 100"
+                        class="w-full rounded-lg border border-gray-300 p-3 focus:border-maroon focus:outline-none focus:ring-2 focus:ring-maroon">
+                </div>
+
+                <div>
+                    <label for="task2" class="mb-1 block font-bold">Assignment - 2</label>
+                    <input type="number" id="task2" min="0" max="100" step="any" placeholder="0 - 100"
+                        class="w-full rounded-lg border border-gray-300 p-3 focus:border-maroon focus:outline-none focus:ring-2 focus:ring-maroon">
+                </div>
+
+                <div>
+                    <label for="task3" class="mb-1 block font-bold">Assignment - 3</label>
+                    <input type="number" id="task3" min="0" max="100" step="any" placeholder="0 - 100"
+                        class="w-full rounded-lg border border-gray-300 p-3 focus:border-maroon focus:outline-none focus:ring-2 focus:ring-maroon">
+                </div>
+
+                <div class="flex gap-4 pt-2">
+                    <button type="submit"
+                        class="flex-1 rounded-lg bg-maroon px-6 py-3 font-semibold text-white transition hover:bg-gold-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+                        Calculate Grade
+                    </button>
+                    <button type="reset"
+                        class="flex-1 rounded-lg bg-gray-500 px-6 py-3 font-semibold text-white transition hover:bg-gray-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+                        Reset
+                    </button>
+                </div>
+            </form>
+
+            <p id="feedback" role="status" aria-live="polite" class="mt-4 min-h-6 font-semibold"></p>
+
+            <section id="report" class="mt-6 hidden">
+                <h2 class="text-xl font-bold text-maroon">Student Grade Report</h2>
+                <p class="mt-3">Student Name: <span id="resultName" class="font-semibold"></span></p>
+                <p>NIM: <span id="resultNIM" class="font-semibold"></span></p>
+                <p>Rounded Score: <span id="resultRounded" class="font-semibold"></span></p>
+
+                <div class="mt-4 overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead class="bg-maroon text-white">
+                            <tr>
+                                <th scope="col" class="p-3">Average Score</th>
+                                <th scope="col" class="p-3">Letter Grade</th>
+                                <th scope="col" class="p-3">Grade Point</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-gray-200">
+                                <td id="resultAverage" class="p-3"></td>
+                                <td id="resultGrade" class="p-3 font-bold"></td>
+                                <td id="resultPoint" class="p-3"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="mt-8">
+                <h2 class="text-xl font-bold text-maroon">Calculation History</h2>
+                <p id="historyEmpty" class="mt-3 text-gray-500">No calculations yet.</p>
+                <ul id="history" class="mt-3 divide-y divide-gray-200"></ul>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="bg-maroon py-6 text-center text-white">
+        <p>&copy; 2026 Asi Jelita Tamba</p>
+        <p class="mt-1 text-sm">Mahasiswa Sistem Informasi, Universitas Advent Indonesia</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/grade.js"></script>
+</body>
+
+</html>

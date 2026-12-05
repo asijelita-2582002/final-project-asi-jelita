@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Asi Jelita Tamba</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+        --color-maroon: #7a1f2b;
+        --color-gold: #c9961a;
+        --color-gold-dark: #8a6508;
+    }
+</style>
+</head>
+
+<body class="bg-amber-50 text-gray-800">
+    <header class="sticky top-0 z-50 bg-maroon text-white shadow-md">
+        <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between px-6 py-4">
+
+            <a href="index.html"
+                class="rounded text-xl font-bold transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                Asi Jelita Tamba</a>
+
+            <button id="menu-button"
+                class="rounded px-2 text-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white md:hidden"
+                aria-label="Buka menu">☰</button>
+
+            <ul id="menu" class="hidden w-full flex-col gap-2 pt-4 md:flex md:w-auto md:flex-row md:gap-6 md:pt-0">
+                <li><a href="index.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Home</a>
+                </li>
+                <li><a href="about.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">About</a>
+                </li>
+                <li><a href="portfolio.html"
+                        class="block rounded py-1 font-medium text-gold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Portfolio</a>
+                </li>
+                <li><a href="grade.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Grade</a>
+                </li>
+                <li><a href="registration.html"
+                        class="block rounded py-1 font-medium transition hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">Registration</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <section class="mx-auto max-w-6xl px-6 pb-4 pt-12 text-center">
+            <h1 class="text-3xl font-bold text-maroon md:text-4xl">Portfolio</h1>
+            <p class="mx-auto mt-3 max-w-2xl text-gray-700">
+                Proyek yang pernah saya kerjakan selama kuliah di Sistem Informasi UNAI,
+                lengkap dengan teknologi yang dipakai dan peran saya di dalamnya.
+            </p>
+        </section>
+
+        <section class="mx-auto max-w-6xl px-6 py-8">
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+
+                <article class="overflow-hidden rounded-xl bg-white shadow transition hover:shadow-lg">
+                    <img src="assets/images/website-saya.jpeg"
+                        alt="Tampilan beranda website pribadi dengan header maroon dan foto profil"
+                        class="aspect-video w-full object-cover">
+                    <div class="p-6">
+                        <span
+                            class="rounded-full bg-gold-dark px-3 py-1 text-xs font-semibold text-white">Individu</span>
+                        <h2 class="mt-3 text-xl font-semibold text-maroon">Website Pribadi</h2>
+                        <p class="mt-2 text-gray-600">
+                            Website multi-halaman yang memperkenalkan diri saya, berisi biodata, galeri
+                            foto liburan, dan formulir kontak dengan tampilan yang responsif.
+                        </p>
+                        <p class="mt-3 text-sm text-gray-700"><strong>Teknologi:</strong> HTML, CSS (Flexbox dan Grid).
+                        </p>
+                        <p class="mt-1 text-sm text-gray-700">
+                            <strong>Kontribusi saya:</strong> Merancang isi dan struktur halaman, menulis teks dan
+                            konten sendiri, menyesuaikan tampilan, menguji di berbagai ukuran layar, dan menayangkannya
+                            dengan domain pribadi. Saya menggunakan bantuan AI untuk contoh kode dan penjelasan konsep.
+                        </p>
+                        <a href="https://github.com/asijelita-2582002/web1-website-pribadi" target="_blank"
+                            rel="noopener"
+                            class="mt-4 inline-block rounded-lg bg-maroon px-4 py-2 text-sm font-semibold text-white transition hover:bg-gold-dark focus:outline-none focus:ring-2 focus:ring-gold-dark focus:ring-offset-2">
+                            Lihat di GitHub
+                        </a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="overflow-hidden rounded-xl bg-white shadow transition hover:shadow-lg">
+                    <img src="assets/images/grading-system.jpeg"
+                        alt="Tampilan aplikasi penghitung nilai dengan formulir nama, NIM, dan tiga nilai tugas, serta hasil rata-rata, nilai huruf, dan angka mutu"
+                        class="aspect-video w-full bg-gray-100 object-contain">
+                    <div class="p-6">
+                        <span
+                            class="rounded-full bg-gold-dark px-3 py-1 text-xs font-semibold text-white">Individu</span>
+                        <h2 class="mt-3 text-xl font-semibold text-maroon">Student Grade Management System</h2>
+                        <p class="mt-2 text-gray-600">
+                            Aplikasi penghitung nilai yang mengubah tiga nilai tugas menjadi nilai huruf
+                            dan angka mutu sesuai standar penilaian UNAI, tanpa perlu menghitung manual.
+                            Hasilnya tampil langsung di halaman dan tersimpan di riwayat perhitungan.
+                        </p>
+                        <p class="mt-3 text-sm text-gray-700"><strong>Teknologi:</strong> HTML, Tailwind CSS, JavaScript (DOM Manipulation & Events)</p>
+                        <p class="mt-1 text-sm text-gray-700">
+                            <strong>Kontribusi saya:</strong> Saya mengerjakan proyek mulai dari membuat formulir input,
+                            menulis fungsi JavaScript untuk menghitung rata-rata dan mengonversi nilai ke huruf mutu,
+                            memvalidasi input, sampai menampilkan hasil secara dinamis di halaman.
+                        </p>
+                        <a href="grade.html"
+                            class="mt-4 inline-block rounded-lg bg-maroon px-4 py-2 text-sm font-semibold text-white transition hover:bg-gold-dark focus:outline-none focus:ring-2 focus:ring-gold-dark focus:ring-offset-2">
+                            Coba Aplikasi
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+    <footer class="bg-maroon py-6 text-center text-white">
+        <p>&copy; 2026 Asi Jelita Tamba</p>
+        <p class="mt-1 text-sm">Mahasiswa Sistem Informasi, Universitas Advent Indonesia</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
